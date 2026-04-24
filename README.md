@@ -5,7 +5,7 @@
 ## 👨‍💻 About Me
 
 
-- 💼 **DevOps Engineer — Cloud & Automation Specialist**  
+- 💼 **Platform Engineer — Cloud & Automation Specialist**  
 - 🌱 Learning & working on **cloud automation, CI/CD, and hybrid cloud monitoring**  
 - 💡 Passionate about automating infrastructure and building scalable cloud solutions  
 
