@@ -6,7 +6,7 @@
 
 
 - 💼 **Platform Engineer — Cloud & on-prem Automation Specialist**  
-- 🌱 Learning & working on **cloud automation, CI/CD, and hybrid cloud monitoring**  
+- 🌱 Learning & working on **cloud automation, CI/CD, and AI integration**  
 - 💡 Passionate about automating infrastructure and building scalable cloud solutions  
 
 ---
