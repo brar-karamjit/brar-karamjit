@@ -1,73 +1,78 @@
-<h1 align="center">Hello, I'm Karamjit</h1>
-
-<br/>
-
-## 👨‍💻 About Me
-
-
-- 💼 **Platform Engineer — Cloud & on-prem Automation Specialist**  
-- 🌱 Learning & working on **cloud automation, CI/CD, and AI integration**  
-- 💡 Passionate about automating infrastructure and building scalable cloud solutions  
-
----
-
-## 🏆 Certifications
-
-![CKA](https://img.shields.io/badge/CKA-Certified-blue?style=for-the-badge)
-![AWS Solutions Architect](https://img.shields.io/badge/AWS-Solutions%20Architect-orange?style=for-the-badge)
-![AWS Developer](https://img.shields.io/badge/AWS-Developer-orange?style=for-the-badge)
-
----
-
-## 🛠 Technical Skills
-
-### ☁️ Cloud & DevOps
-![AWS](https://img.shields.io/badge/AWS-FF9900?logo=amazon-aws&logoColor=white&style=for-the-badge)
-![GCP](https://img.shields.io/badge/GCP-4285F4?logo=google-cloud&logoColor=white&style=for-the-badge)
-![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?logo=kubernetes&logoColor=white&style=for-the-badge)
-![Terraform](https://img.shields.io/badge/Terraform-7B42BC?logo=terraform&logoColor=white&style=for-the-badge)
-![Jenkins](https://img.shields.io/badge/Jenkins-D24939?logo=jenkins&logoColor=white&style=for-the-badge)
-![Docker](https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white&style=for-the-badge)
-![Ansible](https://img.shields.io/badge/Ansible-EE0000?logo=ansible&logoColor=white&style=for-the-badge)
-![SaltStack](https://img.shields.io/badge/SaltStack-000000?logo=saltstack&logoColor=white&style=for-the-badge)
-![Prometheus](https://img.shields.io/badge/Prometheus-E6522C?logo=prometheus&logoColor=white&style=for-the-badge)
-![Splunk](https://img.shields.io/badge/Splunk-080808?logo=splunk&logoColor=white&style=for-the-badge)
-
-### 💻 Programming & Scripting
-![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white&style=for-the-badge)
-![Java](https://img.shields.io/badge/Java-007396?logo=java&logoColor=white&style=for-the-badge)
-![Groovy](https://img.shields.io/badge/Groovy-E69F56?logo=groovy&logoColor=white&style=for-the-badge)
-![Bash](https://img.shields.io/badge/Bash-4EAA25?logo=gnu-bash&logoColor=white&style=for-the-badge)
-![SQL](https://img.shields.io/badge/SQL-4479A1?logo=postgresql&logoColor=white&style=for-the-badge)
-![PowerShell](https://img.shields.io/badge/PowerShell-012456?logo=powershell&logoColor=white&style=for-the-badge)
-
-### 🖥 Operating Systems
-![RHEL](https://img.shields.io/badge/RHEL-EE0000?logo=red-hat&logoColor=white&style=for-the-badge)
-![Ubuntu](https://img.shields.io/badge/Ubuntu-E95420?logo=ubuntu&logoColor=white&style=for-the-badge)
-![Windows Server](https://img.shields.io/badge/Windows_Server-0078D6?logo=windows&logoColor=white&style=for-the-badge)
-
----
-
-## 💼 Work Experience
-
-**System Engineer — Questrade, Toronto, ON** (Dec 2023 – Present)  
-
-
-**Infrastructure Engineer Intern — Questrade, Toronto, ON** (May 2023 – Dec 2023)  
-
-
-**DevOps Engineer Intern — CGI Inc., Markham, ON** (Sep 2022 – Apr 2023)  
-
-
----
-
-## ❤️ Let's Connect
-
-<p>
-<a href="https://github.com/brar-karamjit" target="_blank"><img alt="GitHub" src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
-<a href="https://linkedin.com/in/karamjitbrar" target="_blank"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-<a href="https://karamjitbrar.com" target="_blank"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-9146FF?style=for-the-badge&logo=appveyor&logoColor=white" /></a>
+<p align="center">
+  <img src="./profile-banner.svg" alt="Karamjit Brar — building the glue between infrastructure, automation, and AI" width="100%" />
 </p>
 
+<p align="center">
+  <a href="https://karamjitbrar.com"><strong>Portfolio</strong></a> &nbsp;·&nbsp;
+  <a href="https://www.linkedin.com/in/karamjitbrar/"><strong>LinkedIn</strong></a> &nbsp;·&nbsp;
+  <a href="#selected-projects"><strong>Explore my projects ↓</strong></a>
+</p>
+
+## Hello, I'm Karamjit 👋
+
+I'm an infrastructure and automation engineer who enjoys turning complicated operational processes into tools people actually want to use.
+
+My work sits at the intersection of **cloud and on-prem infrastructure**, **self-service automation**, and **AI-powered operations**. Whether it's a Slack assistant that helps engineers troubleshoot or a workflow that makes DNS provisioning a matter of minutes, I like connecting the pieces and making the result simpler to operate.
+
+> **My kind of engineering:** fewer manual handoffs, useful guardrails, and systems that make the next person's job easier.
+
+## From request to result
+
+```text
+  PEOPLE                 AUTOMATION                    INFRASTRUCTURE
+  ──────                 ──────────                    ──────────────
+  Slack / Jira  ──────▶  Approvals + workflows  ──────▶  Cloud / VMs / DNS
+                               │
+                         Observe & improve
+```
+
+### A few things I've built at work
+
+- **An AI engineering assistant:** Built a Slack-integrated LangChain agent that helps teams investigate Jenkins failures, work with Jira and GitLab, and run network diagnostics. LangSmith provides tracing and usage visibility.
+- **Self-service DNS:** Built an approval-gated Jira → AWS → Jenkins workflow that reduced on-prem Active Directory DNS provisioning from **two days to minutes**.
+- **Smarter WorkSpaces spending:** Analyzed usage and moved over 100 low-usage AWS WorkSpaces to hourly billing, saving **$6,000 per month**.
+- **More reliable VM provisioning:** Worked with my team to stabilize and extend an inherited vSphere and GCP provisioning pipeline, including pre-checks and post-provision integrations.
+
+## Selected projects
+
+### [Kubernetes GitOps Homelab](https://github.com/brar-karamjit/devops_tools) · `platform engineering`
+
+A personal k3s environment on OCI for exploring how platform components fit together. Applications are delivered with Argo CD; Istio, cert-manager, External Secrets, and Prometheus/Grafana provide the supporting platform.
+
+`k3s` `Argo CD` `Helm` `Istio` `Prometheus` `Grafana`
+
+### [Orion](https://github.com/brar-karamjit/orion) · `AI + operations`
+
+A Python deep agent that delegates Kubernetes health checks and troubleshooting to a specialist subagent. Its `kubectl` tools are read-only and designed for inspecting cluster resources, logs, and metrics.
+
+`Python` `AI agents` `Kubernetes` `kubectl`
+
+### [MomentInMotion](https://github.com/brar-karamjit/moment_in_motion) · `application development`
+
+A Django application that suggests activities based on interests, location, and weather, with generative AI for personalized recommendations.
+
+`Python` `Django` `APIs` `Generative AI`
+
+## The toolkit
+
+| Area | Tools and platforms |
+| :--- | :--- |
+| **Automation & delivery** | Python, Bash, PowerShell, Groovy, Jenkins, GitLab CI/CD, SaltStack |
+| **Infrastructure** | AWS, GCP, VMware vSphere, Terraform, RHEL, Windows Server |
+| **AI & observability** | LangChain, LangSmith, Slack, Datadog |
+| **Homelab & exploration** | Kubernetes, Argo CD, Helm, Istio, Prometheus, Grafana |
+| **Package management** | SUSE Multi-Linux Manager for RHEL 9 package sources; Chocolatey for Windows packages |
+
+## Certifications
+
+- **Certified Kubernetes Administrator (CKA)** · The Linux Foundation
+- **AWS Certified Solutions Architect – Associate** · AWS
+- **AWS Certified Developer – Associate** · AWS
+
 ---
 
+<p align="center">
+  <strong>Let's build something that makes the complicated feel simple.</strong><br/><br/>
+  <a href="https://karamjitbrar.com">karamjitbrar.com</a> &nbsp;·&nbsp;
+  <a href="https://www.linkedin.com/in/karamjitbrar/">Connect on LinkedIn</a>
+</p>

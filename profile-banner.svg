@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-labelledby="title desc">
+  <title id="title">Karamjit Brar</title>
+  <desc id="desc">Building the glue between infrastructure, automation, and AI.</desc>
+  <defs>
+    <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b1325"/>
+      <stop offset="1" stop-color="#122b39"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#5eead4"/>
+      <stop offset="1" stop-color="#60a5fa"/>
+    </linearGradient>
+    <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse">
+      <path d="M 36 0 L 0 0 0 36" fill="none" stroke="#b7e5ef" stroke-opacity=".055"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="360" rx="18" fill="url(#background)"/>
+  <rect width="1200" height="360" rx="18" fill="url(#grid)"/>
+  <rect x="55" y="58" width="46" height="4" rx="2" fill="url(#accent)"/>
+  <text x="55" y="98" fill="#79e6d5" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" letter-spacing="3">INFRASTRUCTURE  /  AUTOMATION  /  AI</text>
+  <text x="55" y="173" fill="#f3f8ff" font-family="Arial, Helvetica, sans-serif" font-size="64" font-weight="700">Karamjit Brar</text>
+  <text x="57" y="218" fill="#c0d0df" font-family="Arial, Helvetica, sans-serif" font-size="23">Building the glue between systems and people.</text>
+  <text x="57" y="293" fill="#8da8b9" font-family="Arial, Helvetica, sans-serif" font-size="15" letter-spacing="1.5">CLOUD  ·  SELF-SERVICE  ·  PLATFORM ENGINEERING</text>
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="973" cy="180" r="118" stroke="#62d8cf" stroke-opacity=".12"/>
+    <circle cx="973" cy="180" r="84" stroke="#62d8cf" stroke-opacity=".18"/>
+    <path d="M 851 180 H 905 M 1041 180 H 1095 M 973 58 V 112 M 973 248 V 302" stroke="#68e2d2" stroke-opacity=".55" stroke-width="2"/>
+    <path d="M 908 115 L 931 138 M 1015 222 L 1038 245 M 1038 115 L 1015 138 M 931 222 L 908 245" stroke="#60a5fa" stroke-opacity=".45" stroke-width="2"/>
+    <rect x="922" y="129" width="102" height="102" rx="20" fill="#122b3b" stroke="url(#accent)" stroke-width="2"/>
+    <path d="M 951 167 L 966 180 L 951 193 M 975 193 H 994" stroke="#7ee9d8" stroke-width="4"/>
+  </g>
+  <g fill="#72dfd2">
+    <circle cx="851" cy="180" r="5"/>
+    <circle cx="1095" cy="180" r="5"/>
+    <circle cx="973" cy="58" r="5"/>
+    <circle cx="973" cy="302" r="5"/>
+  </g>
+</svg>
