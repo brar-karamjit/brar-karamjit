@@ -1,115 +1,146 @@
 <p align="center">
-  <img src="./profile-illustration.png" alt="An illustrated cloud landscape with servers, connected lights, and an observatory" width="100%" />
+  <img src="./banner-systems.png" alt="Dark isometric systems artwork depicting intake nodes, fiber-optic automation conduits, modular infrastructure, and telemetry panels" width="100%" />
 </p>
 
 <h1 align="center">Karamjit Brar</h1>
-<p align="center">Infrastructure · Automation · AI</p>
+
+<p align="center">
+  <strong>Infrastructure · Automation · AI Operations</strong><br/>
+  <sub>DevOps &amp; Platform Engineering · Toronto, ON</sub>
+</p>
 
 <p align="center">
   <a href="https://karamjitbrar.com"><strong>Portfolio</strong></a> &nbsp;·&nbsp;
   <a href="https://www.linkedin.com/in/karamjitbrar/"><strong>LinkedIn</strong></a> &nbsp;·&nbsp;
-  <a href="#selected-projects"><strong>Explore my projects ↓</strong></a>
+  <a href="#selected-production-work"><strong>Production Work</strong></a> &nbsp;·&nbsp;
+  <a href="#selected-projects"><strong>Projects ↓</strong></a>
 </p>
 
-## Hello, I'm Karamjit 👋
+<br/>
 
-I'm an infrastructure and automation engineer who enjoys turning complicated operational processes into tools people actually want to use.
+## Hello, I'm Karamjit
 
-My work sits at the intersection of **cloud and on-prem infrastructure**, **self-service automation**, and **AI-powered operations**. Whether it's a Slack assistant that helps engineers troubleshoot or a workflow that makes DNS provisioning a matter of minutes, I like connecting the pieces and making the result simpler to operate.
+I'm an infrastructure and automation engineer who turns slow, ticket-driven operational processes into self-service tools engineers actually want to use.
 
-> **My kind of engineering:** fewer manual handoffs, useful guardrails, and systems that make the next person's job easier.
+My work sits at the intersection of **hybrid cloud & on-prem infrastructure**, **guarded self-service workflows**, and **production AI/ChatOps agents**—connecting Jira, Slack, AWS serverless, CI/CD pipelines, and observability into systems that are safe and simple to operate.
+
+> **My kind of engineering:** fewer manual handoffs, built-in approval & CI guardrails, and platforms that make the next engineer's job easier.
+
+<br/>
 
 ## From request to result
 
-```text
-  PEOPLE                 AUTOMATION                    INFRASTRUCTURE
-  ──────                 ──────────                    ──────────────
-  Slack / Jira  ──────▶  Approvals + workflows  ──────▶  Cloud / VMs / DNS
-                               │
-                         Observe & improve
-```
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/workflow-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/workflow-light.svg" />
+    <img alt="Four-stage infrastructure automation workflow: Intake, Guardrails and Agents, Infrastructure, and Observability with continuous feedback loop" src="./assets/workflow-dark.svg" width="100%" />
+  </picture>
+</p>
 
-### A few things I've built at work
+<br/>
 
-- **An AI engineering assistant:** Built a Slack-integrated LangChain agent that helps teams investigate Jenkins failures, work with Jira and GitLab, and run network diagnostics. LangSmith provides tracing and usage visibility.
-- **Self-service DNS:** Built an approval-gated Jira → AWS → Jenkins workflow that reduced on-prem Active Directory DNS provisioning from **two days to minutes**.
-- **More reliable VM provisioning:** Worked with my team to stabilize and extend an inherited vSphere and GCP provisioning pipeline, including pre-checks and post-provision integrations.
+## Selected production work
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <strong>AI Engineering Assistant</strong> &nbsp;<code>~2,000 queries/mo</code><br/>
+      <sub><em>Built &amp; owned end-to-end</em></sub><br/><br/>
+      Slack-integrated LangChain deep agent running internally to debug failed Jenkins builds, draft GitLab infra MRs, manage Jira intake tickets, query Device42 VM metadata, and run network diagnostics—traced in production with LangSmith.<br/><br/>
+      <sub><code>LangChain</code> <code>LangSmith</code> <code>Slack</code> <code>Jenkins</code> <code>GitLab</code> <code>Jira</code></sub>
+    </td>
+    <td width="50%" valign="top">
+      <strong>Self-Service AD DNS Automation</strong> &nbsp;<code>2 days → minutes</code><br/>
+      <sub><em>Built &amp; owned end-to-end</em></sub><br/><br/>
+      End-to-end self-service workflow for on-prem Windows Active Directory A/CNAME records: Jira intake enforces a two-sysadmin approval gate before triggering AWS API Gateway, Lambda, and Jenkins execution.<br/><br/>
+      <sub><code>Jira</code> <code>AWS API Gateway</code> <code>Lambda</code> <code>Jenkins</code> <code>AD DNS</code></sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <strong>AWS WorkSpaces &amp; Cost Optimization</strong> &nbsp;<code>$6,000/mo saved</code><br/>
+      <sub><em>Built &amp; owned end-to-end</em></sub><br/><br/>
+      Built an approval-gated serverless provisioning flow for on-demand WorkSpaces, and analyzed contractor usage metrics to transition 100+ low-utilization workspaces from monthly to hourly billing.<br/><br/>
+      <sub><code>AWS WorkSpaces</code> <code>API Gateway</code> <code>Lambda</code> <code>FinOps</code></sub>
+    </td>
+    <td width="50%" valign="top">
+      <strong>Hybrid VM Pipeline &amp; Observability</strong> &nbsp;<code>~90% faster</code><br/>
+      <sub><em>Team contributor (pipeline) · Owned end-to-end (observability &amp; diagnostics)</em></sub><br/><br/>
+      Helped stabilize and extend an inherited vSphere &amp; GCP VM pipeline with IP/DNS/AD pre-checks and SaltStack/Satellite/Device42 hooks. Also built Datadog AD/DNS log pipelines and a containerized Django network diagnostics app.<br/><br/>
+      <sub><code>vSphere</code> <code>GCP</code> <code>SaltStack</code> <code>Datadog</code> <code>Django</code></sub>
+    </td>
+  </tr>
+</table>
+
+<br/>
 
 ## Selected projects
 
-### [Kubernetes GitOps Homelab](https://github.com/brar-karamjit/devops_tools) · `platform engineering`
+<table>
+  <tr>
+    <td width="33.3%" valign="top">
+      <strong><a href="https://github.com/brar-karamjit/devops_tools">Kubernetes GitOps Homelab</a></strong><br/>
+      <sub><em>Homelab · Platform Engineering</em></sub><br/><br/>
+      3-node k3s cluster on OCI ARM VMs provisioned with Terraform. GitOps delivery via Argo CD ApplicationSets, Istio, cert-manager, External Secrets (Bitwarden), and Prometheus/Grafana.<br/><br/>
+      <sub><code>k3s</code> <code>Terraform</code> <code>Argo CD</code> <code>Helm</code> <code>Istio</code> <code>OCI</code></sub>
+    </td>
+    <td width="33.3%" valign="top">
+      <strong><a href="https://github.com/brar-karamjit/orion">Orion</a></strong><br/>
+      <sub><em>AI · Operations</em></sub><br/><br/>
+      Python deep agent that delegates Kubernetes health checks and troubleshooting to a specialist subagent using read-only <code>kubectl</code> tools for safe cluster inspection.<br/><br/>
+      <sub><code>Python</code> <code>AI Agents</code> <code>Kubernetes</code> <code>kubectl</code></sub>
+    </td>
+    <td width="33.3%" valign="top">
+      <strong><a href="https://github.com/brar-karamjit/moment_in_motion">MomentInMotion</a></strong><br/>
+      <sub><em>Web · Generative AI</em></sub><br/><br/>
+      Django application that recommends personalized activities based on user interests, location, and live weather data powered by generative AI.<br/><br/>
+      <sub><code>Python</code> <code>Django</code> <code>APIs</code> <code>GenAI</code></sub>
+    </td>
+  </tr>
+</table>
 
-A personal k3s environment on OCI for exploring how platform components fit together. Applications are delivered with Argo CD; Istio, cert-manager, External Secrets, and Prometheus/Grafana provide the supporting platform.
+<br/>
 
-`k3s` `Argo CD` `Helm` `Istio` `Prometheus` `Grafana`
+## Toolkit
 
-### [Orion](https://github.com/brar-karamjit/orion) · `AI + operations`
+| Domain | Scope | Technologies |
+| :--- | :--- | :--- |
+| **Automation & CI/CD** | `Production` | `Python` `Bash` `Groovy` `PowerShell` `Django` `Jenkins` `GitLab CI/CD` `SaltStack` |
+| **Cloud & Infrastructure** | `Production` | `AWS (API Gateway, Lambda, WorkSpaces, IAM, VPC)` `GCP` `VMware vSphere` `Terraform` `RHEL` `Ubuntu` `Windows Server / AD DNS` |
+| **AI & Observability** | `Production` | `LangChain` `LangSmith` `Slack Bolt` `Datadog` |
+| **Kubernetes & GitOps** | `Homelab · CKA` | `Kubernetes (k3s)` `Argo CD` `Helm` `Istio` `cert-manager` `External Secrets` `Prometheus` `Grafana` `OCI` |
 
-A Python deep agent that delegates Kubernetes health checks and troubleshooting to a specialist subagent. Its `kubectl` tools are read-only and designed for inspecting cluster resources, logs, and metrics.
-
-`Python` `AI agents` `Kubernetes` `kubectl`
-
-### [MomentInMotion](https://github.com/brar-karamjit/moment_in_motion) · `application development`
-
-A Django application that suggests activities based on interests, location, and weather, with generative AI for personalized recommendations.
-
-`Python` `Django` `APIs` `Generative AI`
-
-## The toolkit
-
-### Automation & delivery
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Bash](https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white)
-![PowerShell](https://img.shields.io/badge/PowerShell-012456?style=for-the-badge)
-![Groovy](https://img.shields.io/badge/Groovy-4298B8?style=for-the-badge&logo=apachegroovy&logoColor=white)
-![Jenkins](https://img.shields.io/badge/Jenkins-D24939?style=for-the-badge&logo=jenkins&logoColor=white)
-![GitLab CI/CD](https://img.shields.io/badge/GitLab_CI%2FCD-FC6D26?style=for-the-badge&logo=gitlab&logoColor=white)
-![SaltStack](https://img.shields.io/badge/SaltStack-222E36?style=for-the-badge&logo=saltproject&logoColor=white)
-
-### Cloud & infrastructure
-
-![AWS](https://img.shields.io/badge/AWS-FF9900?style=for-the-badge)
-![Google Cloud](https://img.shields.io/badge/Google_Cloud-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white)
-![VMware vSphere](https://img.shields.io/badge/VMware_vSphere-607078?style=for-the-badge&logo=vmware&logoColor=white)
-![Terraform](https://img.shields.io/badge/Terraform-844FBA?style=for-the-badge&logo=terraform&logoColor=white)
-![RHEL](https://img.shields.io/badge/RHEL-EE0000?style=for-the-badge&logo=redhat&logoColor=white)
-![Ubuntu](https://img.shields.io/badge/Ubuntu-E95420?style=for-the-badge&logo=ubuntu&logoColor=white)
-![Windows Server](https://img.shields.io/badge/Windows_Server-0078D6?style=for-the-badge)
-
-### AI & observability
-
-![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
-![LangSmith](https://img.shields.io/badge/LangSmith-1C3C3C?style=for-the-badge)
-![Slack](https://img.shields.io/badge/Slack-4A154B?style=for-the-badge)
-![Datadog](https://img.shields.io/badge/Datadog-632CA6?style=for-the-badge&logo=datadog&logoColor=white)
-
-### Homelab & exploration
-
-![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)
-![Argo CD](https://img.shields.io/badge/Argo_CD-EF7B4D?style=for-the-badge&logo=argo&logoColor=white)
-![Helm](https://img.shields.io/badge/Helm-0F1689?style=for-the-badge&logo=helm&logoColor=white)
-![Istio](https://img.shields.io/badge/Istio-466BB0?style=for-the-badge&logo=istio&logoColor=white)
-![Prometheus](https://img.shields.io/badge/Prometheus-E6522C?style=for-the-badge&logo=prometheus&logoColor=white)
-![Grafana](https://img.shields.io/badge/Grafana-F46800?style=for-the-badge&logo=grafana&logoColor=white)
-
-### Package management
-
-![SUSE Multi-Linux Manager](https://img.shields.io/badge/SUSE_Multi--Linux_Manager-0C322C?style=for-the-badge&logo=suse&logoColor=white)
-![Chocolatey](https://img.shields.io/badge/Chocolatey-80B5E3?style=for-the-badge&logo=chocolatey&logoColor=white)
-
-SUSE Multi-Linux Manager for RHEL 9 package sources; Chocolatey for Windows packages.
+<br/>
 
 ## Certifications
 
-- **Certified Kubernetes Administrator (CKA)** · The Linux Foundation
-- **AWS Certified Solutions Architect – Associate** · AWS
-- **AWS Certified Developer – Associate** · AWS
+<table>
+  <tr>
+    <td width="33.3%" align="center" valign="top">
+      <strong>Certified Kubernetes Administrator (CKA)</strong><br/>
+      <sub>The Linux Foundation · Jul 2025</sub>
+    </td>
+    <td width="33.3%" align="center" valign="top">
+      <strong>AWS Solutions Architect – Associate</strong><br/>
+      <sub>Amazon Web Services · Jan 2025</sub>
+    </td>
+    <td width="33.3%" align="center" valign="top">
+      <strong>AWS Developer – Associate</strong><br/>
+      <sub>Amazon Web Services · Sep 2024</sub>
+    </td>
+  </tr>
+</table>
+
+<br/>
 
 ---
 
 <p align="center">
-  <strong>Let's build something that makes the complicated feel simple.</strong><br/><br/>
-  <a href="https://karamjitbrar.com">karamjitbrar.com</a> &nbsp;·&nbsp;
-  <a href="https://www.linkedin.com/in/karamjitbrar/">Connect on LinkedIn</a>
+  <strong>Let's build systems that make the complicated feel simple.</strong><br/>
+  <sub>
+    <a href="https://karamjitbrar.com">karamjitbrar.com</a> &nbsp;·&nbsp;
+    <a href="https://www.linkedin.com/in/karamjitbrar/">LinkedIn</a> &nbsp;·&nbsp;
+    <a href="https://github.com/brar-karamjit">GitHub</a>
+  </sub>
 </p>
