@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 116" width="960" height="116" role="img" aria-labelledby="title desc">
+  <title id="title">Certifications — CKA, AWS Solutions Architect Associate, AWS Developer Associate</title>
+  <desc id="desc">Three certification cards: Certified Kubernetes Administrator (July 2025), AWS Certified Solutions Architect Associate (January 2025), and AWS Certified Developer Associate (September 2024).</desc>
+  <defs>
+    <linearGradient id="cbg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#17202E"/>
+      <stop offset="100%" stop-color="#111722"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Card 1: CKA (Kubernetes Blue) -->
+  <g transform="translate(0, 4)">
+    <rect width="306" height="108" rx="12" fill="url(#cbg)" stroke="#23427A" stroke-width="1.2"/>
+    <rect x="0" y="0" width="306" height="3.5" rx="2" fill="#326CE5"/>
+    <!-- K8s Helm Icon -->
+    <rect x="18" y="22" width="44" height="44" rx="10" fill="#13264D" stroke="#326CE5" stroke-opacity="0.5" stroke-width="1"/>
+    <g transform="translate(40, 44)" fill="none" stroke="#60A5FA" stroke-width="1.6" stroke-linecap="round">
+      <circle r="8.5"/>
+      <circle r="3" fill="#60A5FA"/>
+      <line x1="0" y1="-12" x2="0" y2="-8.5"/>
+      <line x1="0" y1="8.5" x2="0" y2="12"/>
+      <line x1="-10.4" y1="-6" x2="-7.4" y2="-4.2"/>
+      <line x1="7.4" y1="4.2" x2="10.4" y2="6"/>
+      <line x1="-10.4" y1="6" x2="-7.4" y2="4.2"/>
+      <line x1="7.4" y1="-4.2" x2="10.4" y2="-6"/>
+    </g>
+    <rect x="74" y="20" width="46" height="18" rx="4" fill="#1D3A73"/>
+    <text x="97" y="32.5" text-anchor="middle" fill="#93C5FD" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" font-weight="700">CKA</text>
+    <text x="128" y="32.5" fill="#94A3B8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11">Jul 2025</text>
+    <text x="74" y="57" fill="#F8FAFC" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="600">Certified Kubernetes Admin</text>
+    <text x="74" y="79" fill="#94A3B8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5">The Linux Foundation</text>
+  </g>
+
+  <!-- Card 2: AWS SAA (AWS Amber/Orange) -->
+  <g transform="translate(327, 4)">
+    <rect width="306" height="108" rx="12" fill="url(#cbg)" stroke="#614118" stroke-width="1.2"/>
+    <rect x="0" y="0" width="306" height="3.5" rx="2" fill="#FF9900"/>
+    <!-- Cloud Architecture Icon -->
+    <rect x="18" y="22" width="44" height="44" rx="10" fill="#33230F" stroke="#FF9900" stroke-opacity="0.5" stroke-width="1"/>
+    <path d="M 31 50 H 48.5 A 5.5 5.5 0 0 0 49.5 39.2 A 8 8 0 0 0 34 37.5 A 6 6 0 0 0 31 50 Z" fill="none" stroke="#FBBF24" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M 35 55 Q 40 58 46 55" fill="none" stroke="#FF9900" stroke-width="1.6" stroke-linecap="round"/>
+    <rect x="74" y="20" width="70" height="18" rx="4" fill="#422B0D"/>
+    <text x="109" y="32.5" text-anchor="middle" fill="#FCD34D" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" font-weight="700">AWS · SAA</text>
+    <text x="152" y="32.5" fill="#94A3B8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11">Jan 2025</text>
+    <text x="74" y="57" fill="#F8FAFC" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="600">Solutions Architect</text>
+    <text x="74" y="79" fill="#94A3B8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5">Associate · Amazon Web Services</text>
+  </g>
+
+  <!-- Card 3: AWS DVA (Coral / Orange) -->
+  <g transform="translate(654, 4)">
+    <rect width="306" height="108" rx="12" fill="url(#cbg)" stroke="#62361D" stroke-width="1.2"/>
+    <rect x="0" y="0" width="306" height="3.5" rx="2" fill="#F97316"/>
+    <!-- Developer Code Icon -->
+    <rect x="18" y="22" width="44" height="44" rx="10" fill="#351E12" stroke="#F97316" stroke-opacity="0.5" stroke-width="1"/>
+    <path d="M 35 39 L 29.5 44 L 35 49 M 45 39 L 50.5 44 L 45 49 M 42 36.5 L 38 51.5" fill="none" stroke="#FB923C" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="74" y="20" width="70" height="18" rx="4" fill="#432312"/>
+    <text x="109" y="32.5" text-anchor="middle" fill="#FDBA74" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" font-weight="700">AWS · DVA</text>
+    <text x="152" y="32.5" fill="#94A3B8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11">Sep 2024</text>
+    <text x="74" y="57" fill="#F8FAFC" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="600">AWS Developer</text>
+    <text x="74" y="79" fill="#94A3B8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5">Associate · Amazon Web Services</text>
+  </g>
+</svg>
