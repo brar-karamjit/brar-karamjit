@@ -33,7 +33,6 @@ My work sits at the intersection of **cloud and on-prem infrastructure**, **self
 
 - **An AI engineering assistant:** Built a Slack-integrated LangChain agent that helps teams investigate Jenkins failures, work with Jira and GitLab, and run network diagnostics. LangSmith provides tracing and usage visibility.
 - **Self-service DNS:** Built an approval-gated Jira → AWS → Jenkins workflow that reduced on-prem Active Directory DNS provisioning from **two days to minutes**.
-- **Smarter WorkSpaces spending:** Analyzed usage and moved over 100 low-usage AWS WorkSpaces to hourly billing, saving **$6,000 per month**.
 - **More reliable VM provisioning:** Worked with my team to stabilize and extend an inherited vSphere and GCP provisioning pipeline, including pre-checks and post-provision integrations.
 
 ## Selected projects
