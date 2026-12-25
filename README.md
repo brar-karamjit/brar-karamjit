@@ -1,6 +1,9 @@
 <p align="center">
-  <img src="./profile-banner.svg" alt="Karamjit Brar — building the glue between infrastructure, automation, and AI" width="100%" />
+  <img src="./profile-illustration.png" alt="An illustrated cloud landscape with servers, connected lights, and an observatory" width="100%" />
 </p>
+
+<h1 align="center">Karamjit Brar</h1>
+<p align="center">Infrastructure · Automation · AI</p>
 
 <p align="center">
   <a href="https://karamjitbrar.com"><strong>Portfolio</strong></a> &nbsp;·&nbsp;
@@ -55,13 +58,48 @@ A Django application that suggests activities based on interests, location, and 
 
 ## The toolkit
 
-| Area | Tools and platforms |
-| :--- | :--- |
-| **Automation & delivery** | Python, Bash, PowerShell, Groovy, Jenkins, GitLab CI/CD, SaltStack |
-| **Infrastructure** | AWS, GCP, VMware vSphere, Terraform, RHEL, Windows Server |
-| **AI & observability** | LangChain, LangSmith, Slack, Datadog |
-| **Homelab & exploration** | Kubernetes, Argo CD, Helm, Istio, Prometheus, Grafana |
-| **Package management** | SUSE Multi-Linux Manager for RHEL 9 package sources; Chocolatey for Windows packages |
+### Automation & delivery
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Bash](https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white)
+![PowerShell](https://img.shields.io/badge/PowerShell-012456?style=for-the-badge)
+![Groovy](https://img.shields.io/badge/Groovy-4298B8?style=for-the-badge&logo=apachegroovy&logoColor=white)
+![Jenkins](https://img.shields.io/badge/Jenkins-D24939?style=for-the-badge&logo=jenkins&logoColor=white)
+![GitLab CI/CD](https://img.shields.io/badge/GitLab_CI%2FCD-FC6D26?style=for-the-badge&logo=gitlab&logoColor=white)
+![SaltStack](https://img.shields.io/badge/SaltStack-222E36?style=for-the-badge&logo=saltproject&logoColor=white)
+
+### Cloud & infrastructure
+
+![AWS](https://img.shields.io/badge/AWS-FF9900?style=for-the-badge)
+![Google Cloud](https://img.shields.io/badge/Google_Cloud-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white)
+![VMware vSphere](https://img.shields.io/badge/VMware_vSphere-607078?style=for-the-badge&logo=vmware&logoColor=white)
+![Terraform](https://img.shields.io/badge/Terraform-844FBA?style=for-the-badge&logo=terraform&logoColor=white)
+![RHEL](https://img.shields.io/badge/RHEL-EE0000?style=for-the-badge&logo=redhat&logoColor=white)
+![Ubuntu](https://img.shields.io/badge/Ubuntu-E95420?style=for-the-badge&logo=ubuntu&logoColor=white)
+![Windows Server](https://img.shields.io/badge/Windows_Server-0078D6?style=for-the-badge)
+
+### AI & observability
+
+![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
+![LangSmith](https://img.shields.io/badge/LangSmith-1C3C3C?style=for-the-badge)
+![Slack](https://img.shields.io/badge/Slack-4A154B?style=for-the-badge)
+![Datadog](https://img.shields.io/badge/Datadog-632CA6?style=for-the-badge&logo=datadog&logoColor=white)
+
+### Homelab & exploration
+
+![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)
+![Argo CD](https://img.shields.io/badge/Argo_CD-EF7B4D?style=for-the-badge&logo=argo&logoColor=white)
+![Helm](https://img.shields.io/badge/Helm-0F1689?style=for-the-badge&logo=helm&logoColor=white)
+![Istio](https://img.shields.io/badge/Istio-466BB0?style=for-the-badge&logo=istio&logoColor=white)
+![Prometheus](https://img.shields.io/badge/Prometheus-E6522C?style=for-the-badge&logo=prometheus&logoColor=white)
+![Grafana](https://img.shields.io/badge/Grafana-F46800?style=for-the-badge&logo=grafana&logoColor=white)
+
+### Package management
+
+![SUSE Multi-Linux Manager](https://img.shields.io/badge/SUSE_Multi--Linux_Manager-0C322C?style=for-the-badge&logo=suse&logoColor=white)
+![Chocolatey](https://img.shields.io/badge/Chocolatey-80B5E3?style=for-the-badge&logo=chocolatey&logoColor=white)
+
+SUSE Multi-Linux Manager for RHEL 9 package sources; Chocolatey for Windows packages.
 
 ## Certifications
 
