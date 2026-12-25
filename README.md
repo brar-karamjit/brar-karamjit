@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./banner-systems.png" alt="Dark isometric systems artwork depicting intake nodes, fiber-optic automation conduits, modular infrastructure, and telemetry panels" width="100%" />
+  <img src="./banner-systems.png" alt="Isometric dark systems banner showing Slack and Jira intake flowing through an approval shield gate into AWS, Kubernetes, and GCP infrastructure and live telemetry displays" width="100%" />
 </p>
 
 <h1 align="center">Karamjit Brar</h1>
