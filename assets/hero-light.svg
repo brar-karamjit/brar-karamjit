@@ -1,0 +1,118 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 280" width="960" height="280" role="img" aria-labelledby="hero-title hero-desc">
+  <title id="hero-title">Karamjit Brar — Infrastructure, Automation and AI Operations</title>
+  <desc id="hero-desc">Editorial engineering profile header for Karamjit Brar, DevOps and Platform Engineer in Toronto, showcasing live systems topology across Slack, Jira, GitLab, Jenkins, LangChain, AWS, Kubernetes, Google Cloud, Terraform, and Datadog.</desc>
+  <defs>
+    <pattern id="hero-dots-light" width="20" height="20" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="0.85" fill="#6E6A61" fill-opacity="0.16"/>
+    </pattern>
+    <marker id="h-arr-light" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto">
+      <path d="M 1 2 L 8 5 L 1 8" fill="none" stroke="#B84314" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+    </marker>
+    <marker id="h-arr-ochre-light" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto">
+      <path d="M 1 2 L 8 5 L 1 8" fill="none" stroke="#9A6008" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+    </marker>
+  </defs>
+
+  <!-- Outer Architectural Frame -->
+  <rect x="0.5" y="0.5" width="959" height="279" rx="10" fill="#F7F5F0" stroke="#DCD7CC" stroke-width="1"/>
+  <rect x="1" y="1" width="958" height="278" rx="9.5" fill="url(#hero-dots-light)"/>
+
+  <!-- Left Copper Structural Edge Bar -->
+  <rect x="0.5" y="20" width="3.5" height="240" rx="1.75" fill="#B84314"/>
+
+  <!-- LEFT COLUMN: Identity & Impact -->
+  <g transform="translate(32, 32)">
+    <!-- Eyebrow Pill -->
+    <rect x="0" y="0" width="248" height="24" rx="4" fill="#FDF1EB" stroke="#E5B49D" stroke-width="1"/>
+    <circle cx="13" cy="12" r="3.2" fill="#B84314"/>
+    <text x="24" y="15.5" fill="#A63A10" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" font-weight="700" letter-spacing="0.7">PLATFORM &amp; AI OPS · TORONTO, ON</text>
+
+    <!-- Primary Name -->
+    <text x="0" y="70" fill="#161618" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="36" font-weight="700" letter-spacing="-0.8">Karamjit Brar</text>
+
+    <!-- Discipline Subtitle -->
+    <text x="0" y="98" fill="#4B4943" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15.5" font-weight="500">Infrastructure · Guarded Self-Service · AI Agents</text>
+
+    <!-- Short Value Prop -->
+    <text x="0" y="128" fill="#5E5B53" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5">Turning ticket-heavy hybrid operations into approval-gated</text>
+    <text x="0" y="146" fill="#5E5B53" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5">pipelines, FinOps automation, and traced ChatOps agents.</text>
+
+    <!-- Horizontal Rule -->
+    <line x1="0" y1="170" x2="392" y2="170" stroke="#DCD7CC" stroke-width="1"/>
+
+    <!-- Impact Metrics Strip (3 tabular cells) -->
+    <g transform="translate(0, 184)">
+      <text x="0" y="14" fill="#175C3C" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="14" font-weight="700">~2,000/mo</text>
+      <text x="0" y="31" fill="#5E5B53" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5">AI agent queries</text>
+
+      <line x1="116" y1="2" x2="116" y2="33" stroke="#DCD7CC" stroke-width="1"/>
+      <text x="132" y="14" fill="#175C3C" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="14" font-weight="700">$6,000/mo</text>
+      <text x="132" y="31" fill="#5E5B53" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5">FinOps savings</text>
+
+      <line x1="252" y1="2" x2="252" y2="33" stroke="#DCD7CC" stroke-width="1"/>
+      <text x="268" y="14" fill="#A63A10" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="14" font-weight="700">CKA · AWS 2×</text>
+      <text x="268" y="31" fill="#5E5B53" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5">Verified credentials</text>
+    </g>
+  </g>
+
+  <!-- Vertical Divider -->
+  <line x1="452" y1="24" x2="452" y2="256" stroke="#DCD7CC" stroke-width="1"/>
+
+  <!-- RIGHT COLUMN: Control-Plane Topology Blueprint with Real Logos -->
+  <g transform="translate(474, 22)">
+    <!-- Panel Header -->
+    <text x="0" y="13" fill="#5E5B53" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5" font-weight="700" letter-spacing="1.0">SYSTEMS TOPOLOGY // PRODUCTION &amp; HOMELAB</text>
+    <rect x="378" y="0" width="84" height="18" rx="4" fill="#ECF7F1" stroke="#A8D5BE" stroke-width="0.9"/>
+    <circle cx="389" cy="9" r="2.8" fill="#1D6B47"/>
+    <text x="397" y="12.5" fill="#175C3C" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9" font-weight="700">GUARDED</text>
+
+    <!-- Row 1: Intake (Slack + Jira) -->
+    <rect x="0" y="28" width="132" height="106" rx="8" fill="#FFFFFF" stroke="#DCD7CC" stroke-width="1"/>
+    <text x="12" y="45" fill="#5E5B53" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9" font-weight="700" letter-spacing="0.7">01 INTAKE</text>
+    <g transform="translate(10, 54)"><rect width="112" height="28" rx="5" fill="#F1EFE9" stroke="#DCD7CC" stroke-width="0.9"/><g transform="translate(7.0, 5.0) scale(0.7500)"><rect x="9.1" y="3.8" width="2.2" height="6.8" rx="1.1" fill="#36C5F0"/><rect x="3.8" y="8.4" width="6.8" height="2.2" rx="1.1" fill="#36C5F0"/><circle cx="6.8" cy="6.2" r="1.15" fill="#36C5F0"/><rect x="12.7" y="3.8" width="2.2" height="6.8" rx="1.1" fill="#2EB67D"/><rect x="13.4" y="8.4" width="6.8" height="2.2" rx="1.1" fill="#2EB67D"/><circle cx="17.2" cy="6.2" r="1.15" fill="#2EB67D"/><rect x="12.7" y="13.4" width="2.2" height="6.8" rx="1.1" fill="#ECB22E"/><rect x="13.4" y="13.4" width="6.8" height="2.2" rx="1.1" fill="#ECB22E"/><circle cx="17.2" cy="17.8" r="1.15" fill="#ECB22E"/><rect x="9.1" y="13.4" width="2.2" height="6.8" rx="1.1" fill="#E01E5A"/><rect x="3.8" y="13.4" width="6.8" height="2.2" rx="1.1" fill="#E01E5A"/><circle cx="6.8" cy="17.8" r="1.15" fill="#E01E5A"/></g><text x="30" y="18" fill="#161618" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="500">Slack</text></g>
+    <g transform="translate(10, 90)"><rect width="112" height="28" rx="5" fill="#F1EFE9" stroke="#DCD7CC" stroke-width="0.9"/><g transform="translate(7.0, 5.0) scale(0.7500)"><path d="M 20.5 3.8 H 11.4 A 4.0 4.0 0 0 0 15.4 7.8 H 17.0 V 9.4 A 4.0 4.0 0 0 0 21.0 13.4 V 4.3 A 0.5 0.5 0 0 0 20.5 3.8 Z" fill="#2684FF"/><path d="M 16.0 8.3 H 6.9 A 4.0 4.0 0 0 0 10.9 12.3 H 12.5 V 13.9 A 4.0 4.0 0 0 0 16.5 17.9 V 8.8 A 0.5 0.5 0 0 0 16.0 8.3 Z" fill="#2684FF" opacity="0.82"/><path d="M 11.5 12.8 H 2.8 A 3.9 3.9 0 0 0 6.7 16.7 H 8.2 V 18.2 A 3.9 3.9 0 0 0 12.0 21.8 V 13.3 A 0.5 0.5 0 0 0 11.5 12.8 Z" fill="#0052CC"/></g><text x="30" y="18" fill="#161618" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="500">Jira</text></g>
+
+    <!-- Connector 1 -> 2 -->
+    <line x1="132" y1="81" x2="154" y2="81" stroke="#B84314" stroke-width="1.6" marker-end="url(#h-arr-light)"/>
+
+    <!-- Row 1 Col 2: Automation & Guardrails (GitLab + Jenkins + LangChain) -->
+    <rect x="160" y="28" width="140" height="142" rx="8" fill="#FFFFFF" stroke="#E5B49D" stroke-width="1.1"/>
+    <text x="172" y="45" fill="#A63A10" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9" font-weight="700" letter-spacing="0.7">02 CONTROL GATE</text>
+    <g transform="translate(170, 54)"><rect width="120" height="28" rx="5" fill="#F1EFE9" stroke="#DCD7CC" stroke-width="0.9"/><g transform="translate(7.0, 5.0) scale(0.7500)"><rect x="2.6" y="2.6" width="18.8" height="18.8" rx="4.2" fill="#1C3C3C"/><path d="M 7.5 14.5 L 10.8 11.2 M 13.2 12.8 L 16.5 9.5" stroke="#6CD0A1" stroke-width="2.0" stroke-linecap="round"/><rect x="5.4" y="11.6" width="5.8" height="5.8" rx="2.4" fill="none" stroke="#FFFFFF" stroke-width="1.8"/><rect x="12.8" y="6.6" width="5.8" height="5.8" rx="2.4" fill="none" stroke="#6CD0A1" stroke-width="1.8"/></g><text x="30" y="18" fill="#161618" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="500">LangChain</text></g>
+    <g transform="translate(170, 90)"><rect width="120" height="28" rx="5" fill="#F1EFE9" stroke="#DCD7CC" stroke-width="0.9"/><g transform="translate(7.0, 5.0) scale(0.7500)"><polygon points="12,20.8 15.6,10.0 8.4,10.0" fill="#E24329"/><polygon points="12,20.8 8.4,10.0 3.3,10.0" fill="#FC6D26"/><polygon points="3.3,10.0 2.2,13.3 12,20.8" fill="#FCA326"/><polygon points="3.3,10.0 8.4,10.0 6.2,3.4" fill="#E24329"/><polygon points="12,20.8 15.6,10.0 20.7,10.0" fill="#FC6D26"/><polygon points="20.7,10.0 21.8,13.3 12,20.8" fill="#FCA326"/><polygon points="20.7,10.0 15.6,10.0 17.8,3.4" fill="#E24329"/></g><text x="30" y="18" fill="#161618" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="500">GitLab CI</text></g>
+    <g transform="translate(170, 126)"><rect width="120" height="28" rx="5" fill="#F1EFE9" stroke="#DCD7CC" stroke-width="0.9"/><g transform="translate(7.0, 5.0) scale(0.7500)"><circle cx="12" cy="12" r="9.6" fill="#D33833"/><circle cx="12" cy="9.2" r="4.0" fill="#F0D6B7"/><path d="M 8.2 15.0 Q 12 13.4 15.8 15.0 L 16.8 19.0 Q 12 21.4 7.2 19.0 Z" fill="#2B303A"/><polygon points="10.0,14.5 12.0,17.0 14.0,14.5" fill="#FFFFFF"/><polygon points="9.6,14.2 12.0,15.3 9.6,16.4" fill="#D33833"/><polygon points="14.4,14.2 12.0,15.3 14.4,16.4" fill="#D33833"/><circle cx="12" cy="15.3" r="0.8" fill="#B5231E"/></g><text x="30" y="18" fill="#161618" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="500">Jenkins</text></g>
+
+    <!-- Connector 2 -> 3 -->
+    <line x1="300" y1="98" x2="322" y2="98" stroke="#B84314" stroke-width="1.6" marker-end="url(#h-arr-light)"/>
+
+    <!-- Row 1 Col 3: Target Platforms (AWS + Kubernetes + GCP + Terraform) -->
+    <rect x="328" y="28" width="134" height="178" rx="8" fill="#FFFFFF" stroke="#DCD7CC" stroke-width="1"/>
+    <text x="340" y="45" fill="#5E5B53" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9" font-weight="700" letter-spacing="0.7">03 TARGET INFRA</text>
+    <g transform="translate(338, 54)"><rect width="114" height="28" rx="5" fill="#F1EFE9" stroke="#DCD7CC" stroke-width="0.9"/><g transform="translate(7.0, 5.0) scale(0.7500)"><text x="12" y="13.2" text-anchor="middle" fill="#232F3E" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="9.6" font-weight="800" letter-spacing="-0.4">aws</text><path d="M 3.2 16.5 Q 11.8 21.4 20.2 16.4" fill="none" stroke="#FF9900" stroke-width="1.9" stroke-linecap="round"/><path d="M 18.0 15.6 L 21.2 15.8 L 19.8 18.7" fill="none" stroke="#FF9900" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></g><text x="30" y="18" fill="#161618" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="500">AWS</text></g>
+    <g transform="translate(338, 90)"><rect width="114" height="28" rx="5" fill="#F1EFE9" stroke="#DCD7CC" stroke-width="0.9"/><g transform="translate(7.0, 5.0) scale(0.7500)"><polygon points="12.00,1.40 20.29,5.39 22.33,14.36 16.60,21.55 7.40,21.55 1.67,14.36 3.71,5.39" fill="#326CE5" stroke="#326CE5" stroke-width="1.5" stroke-linejoin="round"/><circle cx="12" cy="12" r="5.3" fill="none" stroke="#FFFFFF" stroke-width="1.35"/><circle cx="12" cy="12" r="1.9" fill="#FFFFFF"/><line x1="12.00" y1="9.60" x2="12.00" y2="4.10" stroke="#FFFFFF" stroke-width="1.35" stroke-linecap="round"/><line x1="13.88" y1="10.50" x2="18.18" y2="7.07" stroke="#FFFFFF" stroke-width="1.35" stroke-linecap="round"/><line x1="14.34" y1="12.53" x2="19.70" y2="13.76" stroke="#FFFFFF" stroke-width="1.35" stroke-linecap="round"/><line x1="13.04" y1="14.16" x2="15.43" y2="19.12" stroke="#FFFFFF" stroke-width="1.35" stroke-linecap="round"/><line x1="10.96" y1="14.16" x2="8.57" y2="19.12" stroke="#FFFFFF" stroke-width="1.35" stroke-linecap="round"/><line x1="9.66" y1="12.53" x2="4.30" y2="13.76" stroke="#FFFFFF" stroke-width="1.35" stroke-linecap="round"/><line x1="10.12" y1="10.50" x2="5.82" y2="7.07" stroke="#FFFFFF" stroke-width="1.35" stroke-linecap="round"/></g><text x="30" y="18" fill="#161618" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="500">Kubernetes</text></g>
+    <g transform="translate(338, 126)"><rect width="114" height="28" rx="5" fill="#F1EFE9" stroke="#DCD7CC" stroke-width="0.9"/><g transform="translate(7.0, 5.0) scale(0.7500)"><path d="M 15.2 9.4 A 4.8 4.8 0 0 0 7.1 8.6 L 9.1 10.6 A 2.1 2.1 0 0 1 13.0 11.1 Z" fill="#EA4335"/><path d="M 7.1 8.6 A 4.8 4.8 0 0 0 5.9 11.7 A 3.8 3.8 0 0 0 7.2 18.9 H 10.2 V 16.1 H 7.2 A 1.3 1.3 0 0 1 7.2 13.6 H 8.4 A 2.2 2.2 0 0 1 9.1 10.6 Z" fill="#4285F4"/><path d="M 10.2 18.9 H 16.5 A 3.9 3.9 0 0 0 19.6 16.9 L 17.5 14.9 A 1.5 1.5 0 0 1 16.3 16.1 H 10.2 Z" fill="#34A853"/><path d="M 19.6 16.9 A 3.9 3.9 0 0 0 16.3 10.6 A 4.8 4.8 0 0 0 15.2 9.4 L 13.0 11.1 A 2.2 2.2 0 0 1 14.8 13.1 H 16.3 A 1.5 1.5 0 0 1 17.5 14.9 Z" fill="#FBBC05"/></g><text x="30" y="18" fill="#161618" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="500">Google Cloud</text></g>
+    <g transform="translate(338, 162)"><rect width="114" height="28" rx="5" fill="#F1EFE9" stroke="#DCD7CC" stroke-width="0.9"/><g transform="translate(7.0, 5.0) scale(0.7500)"><polygon points="9.0,3.2 14.6,6.4 14.6,12.7 9.0,9.5" fill="#7B42BC"/><polygon points="15.4,6.4 21.0,3.2 21.0,9.5 15.4,12.7" fill="#5C4EE5"/><polygon points="2.6,6.8 8.2,10.0 8.2,16.3 2.6,13.1" fill="#7B42BC"/><polygon points="9.0,10.5 14.6,13.7 14.6,20.0 9.0,16.8" fill="#7B42BC"/></g><text x="30" y="18" fill="#161618" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="500">Terraform</text></g>
+
+    <!-- Bottom Left Observability Dock (Datadog + Prometheus + Grafana) -->
+    <rect x="0" y="156" width="132" height="76" rx="8" fill="#FFFFFF" stroke="#E4C993" stroke-width="1"/>
+    <text x="12" y="173" fill="#855206" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9" font-weight="700" letter-spacing="0.7">04 TELEMETRY</text>
+    <g transform="translate(10, 184)">
+      <rect width="34" height="36" rx="6" fill="#F1EFE9" stroke="#DCD7CC" stroke-width="0.9"/>
+      <g transform="translate(7.0, 8.0) scale(0.8333)"><rect x="2.6" y="2.6" width="18.8" height="18.8" rx="4.2" fill="#632CA6"/><path d="M 6.8 8.2 L 8.8 6.4 L 10.6 8.5 L 13.4 8.5 L 15.2 6.4 L 17.2 8.2 L 16.4 14.6 L 12.0 17.8 L 7.6 14.6 Z" fill="#FFFFFF"/><circle cx="10.2" cy="11.6" r="1.05" fill="#632CA6"/><circle cx="13.8" cy="11.6" r="1.05" fill="#632CA6"/><ellipse cx="12.0" cy="14.2" rx="1.6" ry="1.0" fill="#632CA6"/></g>
+    </g>
+    <g transform="translate(49, 184)">
+      <rect width="34" height="36" rx="6" fill="#F1EFE9" stroke="#DCD7CC" stroke-width="0.9"/>
+      <g transform="translate(7.0, 8.0) scale(0.8333)"><circle cx="12" cy="12" r="9.6" fill="#E6522C"/><path d="M 12 5.2 C 13.7 7.6 15.4 9.2 15.4 11.5 C 15.4 13.5 13.9 14.9 12 14.9 C 10.1 14.9 8.6 13.5 8.6 11.5 C 8.6 9.8 9.8 8.3 10.4 7.3 C 10.6 8.5 11.2 9.1 11.5 9.1 C 11.2 7.4 11.6 6.1 12 5.2 Z" fill="#FFFFFF"/><rect x="7.4" y="16.0" width="9.2" height="1.5" rx="0.7" fill="#FFFFFF"/><rect x="9.0" y="18.3" width="6.0" height="1.4" rx="0.7" fill="#FFFFFF"/></g>
+    </g>
+    <g transform="translate(88, 184)">
+      <rect width="34" height="36" rx="6" fill="#F1EFE9" stroke="#DCD7CC" stroke-width="0.9"/>
+      <g transform="translate(7.0, 8.0) scale(0.8333)"><circle cx="12" cy="12.2" r="8.0" fill="none" stroke="#F46800" stroke-width="2.1" stroke-dasharray="10 3"/><path d="M 12 6.0 A 6.2 6.2 0 1 1 6.4 14.8 A 4.0 4.0 0 1 1 14.6 10.2 A 2.0 2.0 0 1 1 11.4 12.8" fill="none" stroke="#F9A825" stroke-width="2.0" stroke-linecap="round"/><circle cx="12" cy="12.2" r="1.7" fill="#F46800"/></g>
+    </g>
+
+    <!-- Telemetry Feedback Path: Infra (bottom) -> Telemetry -> Control Gate -->
+    <path d="M 395 206 V 224 Q 395 232 387 232 H 138" fill="none" stroke="#9A6008" stroke-width="1.4" stroke-dasharray="4 3" marker-end="url(#h-arr-ochre-light)"/>
+    <path d="M 132 194 H 222 Q 230 194 230 186 V 175" fill="none" stroke="#9A6008" stroke-width="1.4" stroke-dasharray="4 3" marker-end="url(#h-arr-ochre-light)"/>
+    <rect x="194" y="221" width="154" height="20" rx="4" fill="#F7F5F0" stroke="#E4C993" stroke-width="0.8"/>
+    <text x="271" y="234" text-anchor="middle" fill="#855206" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="8.8" font-weight="600">traces · latency · cost</text>
+  </g>
+</svg>
